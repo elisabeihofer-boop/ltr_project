@@ -1,0 +1,93 @@
+item_id,L1,model,target_word,retrieved
+6098,German,llama3.1:latest,milk,Milk
+6102,German,llama3.1:latest,log,"Log
+
+or possibly Logjam"
+6116,German,llama3.1:latest,export,Export
+6133,German,llama3.1:latest,mistaken,mistaken
+6157,German,llama3.1:latest,fantasy,Fantasy
+6161,German,llama3.1:latest,mighty,very
+6173,German,llama3.1:latest,reasoning,Train of thought
+6178,German,llama3.1:latest,cabin,Cabin
+6200,German,llama3.1:latest,general,general
+6227,German,llama3.1:latest,valuable,valuable
+6296,German,llama3.1:latest,offender,Juvenile Offender
+6303,German,llama3.1:latest,bookcase,Bookshelf
+6304,German,llama3.1:latest,nurse,Nurse
+6423,German,llama3.1:latest,logo,Logo
+6428,German,llama3.1:latest,chain,Chain
+6432,German,llama3.1:latest,up,up
+6447,German,llama3.1:latest,end,End
+6472,German,llama3.1:latest,face,face
+6487,German,llama3.1:latest,unreasonable,unreasonable
+6522,German,llama3.1:latest,definite,Bestseller
+6528,German,llama3.1:latest,sitting,Session
+6536,German,llama3.1:latest,singing,Singing
+6577,German,llama3.1:latest,breakout,Breakout
+6586,German,llama3.1:latest,shrug,shrug
+6611,German,llama3.1:latest,jasmine,Jasmine
+6669,German,llama3.1:latest,adoption,Adoption
+6687,German,llama3.1:latest,issue,pronounce
+6736,German,llama3.1:latest,induce,persuade
+6738,German,llama3.1:latest,profile,Profile
+6756,German,llama3.1:latest,minimalist,Minimalist
+6098,Spanish,llama3.1:latest,milk,Milk
+6102,Spanish,llama3.1:latest,log,Log
+6116,Spanish,llama3.1:latest,export,Export
+6133,Spanish,llama3.1:latest,mistaken,Misunderstood
+6157,Spanish,llama3.1:latest,fantasy,Fantasy
+6161,Spanish,llama3.1:latest,mighty,Amazingly
+6173,Spanish,llama3.1:latest,reasoning,Reason
+6178,Spanish,llama3.1:latest,cabin,Cabin
+6200,Spanish,llama3.1:latest,general,Global
+6227,Spanish,llama3.1:latest,valuable,Vital
+6296,Spanish,llama3.1:latest,offender,Juvenile delinquent
+6303,Spanish,llama3.1:latest,bookcase,bookshelf
+6304,Spanish,llama3.1:latest,nurse,nurse
+6423,Spanish,llama3.1:latest,logo,Logo
+6428,Spanish,llama3.1:latest,chain,Chain
+6432,Spanish,llama3.1:latest,up,upstairs
+6447,Spanish,llama3.1:latest,end,Victory
+6472,Spanish,llama3.1:latest,face,Face
+6487,Spanish,llama3.1:latest,unreasonable,Unreasonable
+6522,Spanish,llama3.1:latest,definite,Certain
+6528,Spanish,llama3.1:latest,sitting,shift
+6536,Spanish,llama3.1:latest,singing,Singing
+6577,Spanish,llama3.1:latest,breakout,breakout
+6586,Spanish,llama3.1:latest,shrug,Shrug
+6611,Spanish,llama3.1:latest,jasmine,jasmine
+6669,Spanish,llama3.1:latest,adoption,adoption
+6687,Spanish,llama3.1:latest,issue,issue
+6736,Spanish,llama3.1:latest,induce,Convince
+6738,Spanish,llama3.1:latest,profile,Profile
+6756,Spanish,llama3.1:latest,minimalist,Minimalist
+6098,Mandarin Chinese,llama3.1:latest,milk,Milk
+6102,Mandarin Chinese,llama3.1:latest,log,Log
+6116,Mandarin Chinese,llama3.1:latest,export,Export
+6133,Mandarin Chinese,llama3.1:latest,mistaken,Mistake
+6157,Mandarin Chinese,llama3.1:latest,fantasy,fantasy
+6161,Mandarin Chinese,llama3.1:latest,mighty,Extremely
+6173,Mandarin Chinese,llama3.1:latest,reasoning,Reasoning
+6178,Mandarin Chinese,llama3.1:latest,cabin,Cabin
+6200,Mandarin Chinese,llama3.1:latest,general,General
+6227,Mandarin Chinese,llama3.1:latest,valuable,valuable
+6296,Mandarin Chinese,llama3.1:latest,offender,Offender
+6303,Mandarin Chinese,llama3.1:latest,bookcase,bookshelf
+6304,Mandarin Chinese,llama3.1:latest,nurse,Nurse
+6423,Mandarin Chinese,llama3.1:latest,logo,Logo
+6428,Mandarin Chinese,llama3.1:latest,chain,chain
+6432,Mandarin Chinese,llama3.1:latest,up,Up
+6447,Mandarin Chinese,llama3.1:latest,end,Last
+6472,Mandarin Chinese,llama3.1:latest,face,face
+6487,Mandarin Chinese,llama3.1:latest,unreasonable,Excessive
+6522,Mandarin Chinese,llama3.1:latest,definite,Certain
+6528,Mandarin Chinese,llama3.1:latest,sitting,Service
+6536,Mandarin Chinese,llama3.1:latest,singing,Sing
+6577,Mandarin Chinese,llama3.1:latest,breakout,Breakout
+6586,Mandarin Chinese,llama3.1:latest,shrug,Shrug
+6611,Mandarin Chinese,llama3.1:latest,jasmine,Jasmine
+6669,Mandarin Chinese,llama3.1:latest,adoption,Adoption
+6687,Mandarin Chinese,llama3.1:latest,issue,Publish
+6736,Mandarin Chinese,llama3.1:latest,induce,Lure
+6738,Mandarin Chinese,llama3.1:latest,profile,International image
+6756,Mandarin Chinese,llama3.1:latest,minimalist,Minimalism
