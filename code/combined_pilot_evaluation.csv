@@ -1,0 +1,185 @@
+item_id,L1,model,target_word,retrieved,target_normalized,retrieved_normalized,exact_match
+6098,German,qwen3.6:latest,milk,milk,milk,milk,True
+6102,German,qwen3.6:latest,log,log,log,log,True
+6116,German,qwen3.6:latest,export,export,export,export,True
+6133,German,qwen3.6:latest,mistaken,wrong,mistaken,wrong,False
+6157,German,qwen3.6:latest,fantasy,fantasy,fantasy,fantasy,True
+6161,German,qwen3.6:latest,mighty,much,mighty,much,False
+6173,German,qwen3.6:latest,reasoning,reasoning,reasoning,reasoning,True
+6178,German,qwen3.6:latest,cabin,cabin,cabin,cabin,True
+6200,German,qwen3.6:latest,general,general,general,general,True
+6227,German,qwen3.6:latest,valuable,valuable,valuable,valuable,True
+6296,German,qwen3.6:latest,offender,offender,offender,offender,True
+6303,German,qwen3.6:latest,bookcase,bookcase,bookcase,bookcase,True
+6304,German,qwen3.6:latest,nurse,nurse,nurse,nurse,True
+6423,German,qwen3.6:latest,logo,logo,logo,logo,True
+6428,German,qwen3.6:latest,chain,chain,chain,chain,True
+6432,German,qwen3.6:latest,up,up,up,up,True
+6447,German,qwen3.6:latest,end,end,end,end,True
+6472,German,qwen3.6:latest,face,face,face,face,True
+6487,German,qwen3.6:latest,unreasonable,unreasonable,unreasonable,unreasonable,True
+6522,German,qwen3.6:latest,definite,destined,definite,destined,False
+6528,German,qwen3.6:latest,sitting,session,sitting,session,False
+6536,German,qwen3.6:latest,singing,singing,singing,singing,True
+6577,German,qwen3.6:latest,breakout,breakout,breakout,breakout,True
+6586,German,qwen3.6:latest,shrug,shrug,shrug,shrug,True
+6611,German,qwen3.6:latest,jasmine,jasmine,jasmine,jasmine,True
+6669,German,qwen3.6:latest,adoption,adoption,adoption,adoption,True
+6687,German,qwen3.6:latest,issue,pronounce,issue,pronounce,False
+6736,German,qwen3.6:latest,induce,inspire,induce,inspire,False
+6738,German,qwen3.6:latest,profile,profile,profile,profile,True
+6756,German,qwen3.6:latest,minimalist,minimalist,minimalist,minimalist,True
+6098,Spanish,qwen3.6:latest,milk,milk,milk,milk,True
+6102,Spanish,qwen3.6:latest,log,log,log,log,True
+6116,Spanish,qwen3.6:latest,export,exportation,export,exportation,False
+6133,Spanish,qwen3.6:latest,mistaken,mistaken,mistaken,mistaken,True
+6157,Spanish,qwen3.6:latest,fantasy,fantasy,fantasy,fantasy,True
+6161,Spanish,qwen3.6:latest,mighty,marvelous,mighty,marvelous,False
+6173,Spanish,qwen3.6:latest,reasoning,reason,reasoning,reason,False
+6178,Spanish,qwen3.6:latest,cabin,cabin,cabin,cabin,True
+6200,Spanish,qwen3.6:latest,general,global,general,global,False
+6227,Spanish,qwen3.6:latest,valuable,valuable,valuable,valuable,True
+6296,Spanish,qwen3.6:latest,offender,offender,offender,offender,True
+6303,Spanish,qwen3.6:latest,bookcase,bookstore,bookcase,bookstore,False
+6304,Spanish,qwen3.6:latest,nurse,nurse,nurse,nurse,True
+6423,Spanish,qwen3.6:latest,logo,logo,logo,logo,True
+6428,Spanish,qwen3.6:latest,chain,chain,chain,chain,True
+6432,Spanish,qwen3.6:latest,up,up,up,up,True
+6447,Spanish,qwen3.6:latest,end,end,end,end,True
+6472,Spanish,qwen3.6:latest,face,face,face,face,True
+6487,Spanish,qwen3.6:latest,unreasonable,unreasonable,unreasonable,unreasonable,True
+6522,Spanish,qwen3.6:latest,definite,doubtful,definite,doubtful,False
+6528,Spanish,qwen3.6:latest,sitting,shift,sitting,shift,False
+6536,Spanish,qwen3.6:latest,singing,singing,singing,singing,True
+6577,Spanish,qwen3.6:latest,breakout,breakout,breakout,breakout,True
+6586,Spanish,qwen3.6:latest,shrug,shrug,shrug,shrug,True
+6611,Spanish,qwen3.6:latest,jasmine,jasmine,jasmine,jasmine,True
+6669,Spanish,qwen3.6:latest,adoption,adoption,adoption,adoption,True
+6687,Spanish,qwen3.6:latest,issue,issue,issue,issue,True
+6736,Spanish,qwen3.6:latest,induce,induce,induce,induce,True
+6738,Spanish,qwen3.6:latest,profile,profile,profile,profile,True
+6756,Spanish,qwen3.6:latest,minimalist,minimalist,minimalist,minimalist,True
+6098,Mandarin Chinese,qwen3.6:latest,milk,milk,milk,milk,True
+6102,Mandarin Chinese,qwen3.6:latest,log,log,log,log,True
+6116,Mandarin Chinese,qwen3.6:latest,export,export,export,export,True
+6133,Mandarin Chinese,qwen3.6:latest,mistaken,mistaken,mistaken,mistaken,True
+6157,Mandarin Chinese,qwen3.6:latest,fantasy,fantasy,fantasy,fantasy,True
+6161,Mandarin Chinese,qwen3.6:latest,mighty,much,mighty,much,False
+6173,Mandarin Chinese,qwen3.6:latest,reasoning,reasoning,reasoning,reasoning,True
+6178,Mandarin Chinese,qwen3.6:latest,cabin,cabin,cabin,cabin,True
+6200,Mandarin Chinese,qwen3.6:latest,general,general,general,general,True
+6227,Mandarin Chinese,qwen3.6:latest,valuable,valuable,valuable,valuable,True
+6296,Mandarin Chinese,qwen3.6:latest,offender,offender,offender,offender,True
+6303,Mandarin Chinese,qwen3.6:latest,bookcase,bookcase,bookcase,bookcase,True
+6304,Mandarin Chinese,qwen3.6:latest,nurse,nurse,nurse,nurse,True
+6423,Mandarin Chinese,qwen3.6:latest,logo,logo,logo,logo,True
+6428,Mandarin Chinese,qwen3.6:latest,chain,chain,chain,chain,True
+6432,Mandarin Chinese,qwen3.6:latest,up,up,up,up,True
+6447,Mandarin Chinese,qwen3.6:latest,end,end,end,end,True
+6472,Mandarin Chinese,qwen3.6:latest,face,face,face,face,True
+6487,Mandarin Chinese,qwen3.6:latest,unreasonable,unreasonable,unreasonable,unreasonable,True
+6522,Mandarin Chinese,qwen3.6:latest,definite,definite,definite,definite,True
+6528,Mandarin Chinese,qwen3.6:latest,sitting,seating,sitting,seating,False
+6536,Mandarin Chinese,qwen3.6:latest,singing,sing,singing,sing,False
+6577,Mandarin Chinese,qwen3.6:latest,breakout,breakout,breakout,breakout,True
+6586,Mandarin Chinese,qwen3.6:latest,shrug,shrug,shrug,shrug,True
+6611,Mandarin Chinese,qwen3.6:latest,jasmine,jasmine,jasmine,jasmine,True
+6669,Mandarin Chinese,qwen3.6:latest,adoption,adoption,adoption,adoption,True
+6687,Mandarin Chinese,qwen3.6:latest,issue,issue,issue,issue,True
+6736,Mandarin Chinese,qwen3.6:latest,induce,induce,induce,induce,True
+6738,Mandarin Chinese,qwen3.6:latest,profile,public image,profile,public image,False
+6756,Mandarin Chinese,qwen3.6:latest,minimalist,minimalist,minimalist,minimalist,True
+6098,German,llama3.1:latest,milk,Milk,milk,milk,True
+6102,German,llama3.1:latest,log,"Log
+
+or possibly Logjam",log,"log
+
+or possibly logjam",False
+6116,German,llama3.1:latest,export,Export,export,export,True
+6133,German,llama3.1:latest,mistaken,mistaken,mistaken,mistaken,True
+6157,German,llama3.1:latest,fantasy,Fantasy,fantasy,fantasy,True
+6161,German,llama3.1:latest,mighty,very,mighty,very,False
+6173,German,llama3.1:latest,reasoning,Train of thought,reasoning,train of thought,False
+6178,German,llama3.1:latest,cabin,Cabin,cabin,cabin,True
+6200,German,llama3.1:latest,general,general,general,general,True
+6227,German,llama3.1:latest,valuable,valuable,valuable,valuable,True
+6296,German,llama3.1:latest,offender,Juvenile Offender,offender,juvenile offender,False
+6303,German,llama3.1:latest,bookcase,Bookshelf,bookcase,bookshelf,False
+6304,German,llama3.1:latest,nurse,Nurse,nurse,nurse,True
+6423,German,llama3.1:latest,logo,Logo,logo,logo,True
+6428,German,llama3.1:latest,chain,Chain,chain,chain,True
+6432,German,llama3.1:latest,up,up,up,up,True
+6447,German,llama3.1:latest,end,End,end,end,True
+6472,German,llama3.1:latest,face,face,face,face,True
+6487,German,llama3.1:latest,unreasonable,unreasonable,unreasonable,unreasonable,True
+6522,German,llama3.1:latest,definite,Bestseller,definite,bestseller,False
+6528,German,llama3.1:latest,sitting,Session,sitting,session,False
+6536,German,llama3.1:latest,singing,Singing,singing,singing,True
+6577,German,llama3.1:latest,breakout,Breakout,breakout,breakout,True
+6586,German,llama3.1:latest,shrug,shrug,shrug,shrug,True
+6611,German,llama3.1:latest,jasmine,Jasmine,jasmine,jasmine,True
+6669,German,llama3.1:latest,adoption,Adoption,adoption,adoption,True
+6687,German,llama3.1:latest,issue,pronounce,issue,pronounce,False
+6736,German,llama3.1:latest,induce,persuade,induce,persuade,False
+6738,German,llama3.1:latest,profile,Profile,profile,profile,True
+6756,German,llama3.1:latest,minimalist,Minimalist,minimalist,minimalist,True
+6098,Spanish,llama3.1:latest,milk,Milk,milk,milk,True
+6102,Spanish,llama3.1:latest,log,Log,log,log,True
+6116,Spanish,llama3.1:latest,export,Export,export,export,True
+6133,Spanish,llama3.1:latest,mistaken,Misunderstood,mistaken,misunderstood,False
+6157,Spanish,llama3.1:latest,fantasy,Fantasy,fantasy,fantasy,True
+6161,Spanish,llama3.1:latest,mighty,Amazingly,mighty,amazingly,False
+6173,Spanish,llama3.1:latest,reasoning,Reason,reasoning,reason,False
+6178,Spanish,llama3.1:latest,cabin,Cabin,cabin,cabin,True
+6200,Spanish,llama3.1:latest,general,Global,general,global,False
+6227,Spanish,llama3.1:latest,valuable,Vital,valuable,vital,False
+6296,Spanish,llama3.1:latest,offender,Juvenile delinquent,offender,juvenile delinquent,False
+6303,Spanish,llama3.1:latest,bookcase,bookshelf,bookcase,bookshelf,False
+6304,Spanish,llama3.1:latest,nurse,nurse,nurse,nurse,True
+6423,Spanish,llama3.1:latest,logo,Logo,logo,logo,True
+6428,Spanish,llama3.1:latest,chain,Chain,chain,chain,True
+6432,Spanish,llama3.1:latest,up,upstairs,up,upstairs,False
+6447,Spanish,llama3.1:latest,end,Victory,end,victory,False
+6472,Spanish,llama3.1:latest,face,Face,face,face,True
+6487,Spanish,llama3.1:latest,unreasonable,Unreasonable,unreasonable,unreasonable,True
+6522,Spanish,llama3.1:latest,definite,Certain,definite,certain,False
+6528,Spanish,llama3.1:latest,sitting,shift,sitting,shift,False
+6536,Spanish,llama3.1:latest,singing,Singing,singing,singing,True
+6577,Spanish,llama3.1:latest,breakout,breakout,breakout,breakout,True
+6586,Spanish,llama3.1:latest,shrug,Shrug,shrug,shrug,True
+6611,Spanish,llama3.1:latest,jasmine,jasmine,jasmine,jasmine,True
+6669,Spanish,llama3.1:latest,adoption,adoption,adoption,adoption,True
+6687,Spanish,llama3.1:latest,issue,issue,issue,issue,True
+6736,Spanish,llama3.1:latest,induce,Convince,induce,convince,False
+6738,Spanish,llama3.1:latest,profile,Profile,profile,profile,True
+6756,Spanish,llama3.1:latest,minimalist,Minimalist,minimalist,minimalist,True
+6098,Mandarin Chinese,llama3.1:latest,milk,Milk,milk,milk,True
+6102,Mandarin Chinese,llama3.1:latest,log,Log,log,log,True
+6116,Mandarin Chinese,llama3.1:latest,export,Export,export,export,True
+6133,Mandarin Chinese,llama3.1:latest,mistaken,Mistake,mistaken,mistake,False
+6157,Mandarin Chinese,llama3.1:latest,fantasy,fantasy,fantasy,fantasy,True
+6161,Mandarin Chinese,llama3.1:latest,mighty,Extremely,mighty,extremely,False
+6173,Mandarin Chinese,llama3.1:latest,reasoning,Reasoning,reasoning,reasoning,True
+6178,Mandarin Chinese,llama3.1:latest,cabin,Cabin,cabin,cabin,True
+6200,Mandarin Chinese,llama3.1:latest,general,General,general,general,True
+6227,Mandarin Chinese,llama3.1:latest,valuable,valuable,valuable,valuable,True
+6296,Mandarin Chinese,llama3.1:latest,offender,Offender,offender,offender,True
+6303,Mandarin Chinese,llama3.1:latest,bookcase,bookshelf,bookcase,bookshelf,False
+6304,Mandarin Chinese,llama3.1:latest,nurse,Nurse,nurse,nurse,True
+6423,Mandarin Chinese,llama3.1:latest,logo,Logo,logo,logo,True
+6428,Mandarin Chinese,llama3.1:latest,chain,chain,chain,chain,True
+6432,Mandarin Chinese,llama3.1:latest,up,Up,up,up,True
+6447,Mandarin Chinese,llama3.1:latest,end,Last,end,last,False
+6472,Mandarin Chinese,llama3.1:latest,face,face,face,face,True
+6487,Mandarin Chinese,llama3.1:latest,unreasonable,Excessive,unreasonable,excessive,False
+6522,Mandarin Chinese,llama3.1:latest,definite,Certain,definite,certain,False
+6528,Mandarin Chinese,llama3.1:latest,sitting,Service,sitting,service,False
+6536,Mandarin Chinese,llama3.1:latest,singing,Sing,singing,sing,False
+6577,Mandarin Chinese,llama3.1:latest,breakout,Breakout,breakout,breakout,True
+6586,Mandarin Chinese,llama3.1:latest,shrug,Shrug,shrug,shrug,True
+6611,Mandarin Chinese,llama3.1:latest,jasmine,Jasmine,jasmine,jasmine,True
+6669,Mandarin Chinese,llama3.1:latest,adoption,Adoption,adoption,adoption,True
+6687,Mandarin Chinese,llama3.1:latest,issue,Publish,issue,publish,False
+6736,Mandarin Chinese,llama3.1:latest,induce,Lure,induce,lure,False
+6738,Mandarin Chinese,llama3.1:latest,profile,International image,profile,international image,False
+6756,Mandarin Chinese,llama3.1:latest,minimalist,Minimalism,minimalist,minimalism,False

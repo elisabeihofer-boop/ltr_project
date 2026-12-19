@@ -1,0 +1,7 @@
+model,L1,accuracy
+llama3.1:latest,German,70.0
+llama3.1:latest,Mandarin Chinese,60.0
+llama3.1:latest,Spanish,60.0
+qwen3.6:latest,German,80.0
+qwen3.6:latest,Mandarin Chinese,86.67
+qwen3.6:latest,Spanish,76.67
