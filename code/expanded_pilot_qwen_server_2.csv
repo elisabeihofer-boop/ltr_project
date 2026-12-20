@@ -1,0 +1,91 @@
+item_id,L1,model,target_word,retrieved
+6098,German,qwen3.6:latest,milk,milk
+6102,German,qwen3.6:latest,log,log
+6116,German,qwen3.6:latest,export,export
+6133,German,qwen3.6:latest,mistaken,wrong
+6157,German,qwen3.6:latest,fantasy,fantasy
+6161,German,qwen3.6:latest,mighty,most
+6173,German,qwen3.6:latest,reasoning,reasoning
+6178,German,qwen3.6:latest,cabin,cabin
+6200,German,qwen3.6:latest,general,general
+6227,German,qwen3.6:latest,valuable,valuable
+6296,German,qwen3.6:latest,offender,offender
+6303,German,qwen3.6:latest,bookcase,bookcase
+6304,German,qwen3.6:latest,nurse,nurse
+6423,German,qwen3.6:latest,logo,logo
+6428,German,qwen3.6:latest,chain,chain
+6432,German,qwen3.6:latest,up,up
+6447,German,qwen3.6:latest,end,end
+6472,German,qwen3.6:latest,face,face
+6487,German,qwen3.6:latest,unreasonable,unreasonable
+6522,German,qwen3.6:latest,definite,definitely
+6528,German,qwen3.6:latest,sitting,session
+6536,German,qwen3.6:latest,singing,singing
+6577,German,qwen3.6:latest,breakout,breakout
+6586,German,qwen3.6:latest,shrug,shrug
+6611,German,qwen3.6:latest,jasmine,jasmine
+6669,German,qwen3.6:latest,adoption,adoption
+6687,German,qwen3.6:latest,issue,instruct
+6736,German,qwen3.6:latest,induce,induce
+6738,German,qwen3.6:latest,profile,profile
+6756,German,qwen3.6:latest,minimalist,minimalist
+6098,Spanish,qwen3.6:latest,milk,milk
+6102,Spanish,qwen3.6:latest,log,log
+6116,Spanish,qwen3.6:latest,export,exportation
+6133,Spanish,qwen3.6:latest,mistaken,mistaken
+6157,Spanish,qwen3.6:latest,fantasy,fantasy
+6161,Spanish,qwen3.6:latest,mighty,marvelous
+6173,Spanish,qwen3.6:latest,reasoning,reason
+6178,Spanish,qwen3.6:latest,cabin,cabin
+6200,Spanish,qwen3.6:latest,general,global
+6227,Spanish,qwen3.6:latest,valuable,valuable
+6296,Spanish,qwen3.6:latest,offender,offender
+6303,Spanish,qwen3.6:latest,bookcase,bookstore
+6304,Spanish,qwen3.6:latest,nurse,nurse
+6423,Spanish,qwen3.6:latest,logo,logo
+6428,Spanish,qwen3.6:latest,chain,chain
+6432,Spanish,qwen3.6:latest,up,up
+6447,Spanish,qwen3.6:latest,end,end
+6472,Spanish,qwen3.6:latest,face,face
+6487,Spanish,qwen3.6:latest,unreasonable,unreasonable
+6522,Spanish,qwen3.6:latest,definite,doubtful
+6528,Spanish,qwen3.6:latest,sitting,shift
+6536,Spanish,qwen3.6:latest,singing,singing
+6577,Spanish,qwen3.6:latest,breakout,breakout
+6586,Spanish,qwen3.6:latest,shrug,shrug
+6611,Spanish,qwen3.6:latest,jasmine,jasmine
+6669,Spanish,qwen3.6:latest,adoption,adoption
+6687,Spanish,qwen3.6:latest,issue,issue
+6736,Spanish,qwen3.6:latest,induce,induce
+6738,Spanish,qwen3.6:latest,profile,profile
+6756,Spanish,qwen3.6:latest,minimalist,minimalist
+6098,Mandarin Chinese,qwen3.6:latest,milk,milk
+6102,Mandarin Chinese,qwen3.6:latest,log,log
+6116,Mandarin Chinese,qwen3.6:latest,export,export
+6133,Mandarin Chinese,qwen3.6:latest,mistaken,mistaken
+6157,Mandarin Chinese,qwen3.6:latest,fantasy,fantasy
+6161,Mandarin Chinese,qwen3.6:latest,mighty,much
+6173,Mandarin Chinese,qwen3.6:latest,reasoning,reasoning
+6178,Mandarin Chinese,qwen3.6:latest,cabin,cabin
+6200,Mandarin Chinese,qwen3.6:latest,general,general
+6227,Mandarin Chinese,qwen3.6:latest,valuable,valuable
+6296,Mandarin Chinese,qwen3.6:latest,offender,offender
+6303,Mandarin Chinese,qwen3.6:latest,bookcase,bookcase
+6304,Mandarin Chinese,qwen3.6:latest,nurse,nurse
+6423,Mandarin Chinese,qwen3.6:latest,logo,logo
+6428,Mandarin Chinese,qwen3.6:latest,chain,chain
+6432,Mandarin Chinese,qwen3.6:latest,up,up
+6447,Mandarin Chinese,qwen3.6:latest,end,end
+6472,Mandarin Chinese,qwen3.6:latest,face,face
+6487,Mandarin Chinese,qwen3.6:latest,unreasonable,unreasonable
+6522,Mandarin Chinese,qwen3.6:latest,definite,definite
+6528,Mandarin Chinese,qwen3.6:latest,sitting,session
+6536,Mandarin Chinese,qwen3.6:latest,singing,sing
+6577,Mandarin Chinese,qwen3.6:latest,breakout,breakout
+6586,Mandarin Chinese,qwen3.6:latest,shrug,shrug
+6611,Mandarin Chinese,qwen3.6:latest,jasmine,jasmine
+6669,Mandarin Chinese,qwen3.6:latest,adoption,adoption
+6687,Mandarin Chinese,qwen3.6:latest,issue,issue
+6736,Mandarin Chinese,qwen3.6:latest,induce,induce
+6738,Mandarin Chinese,qwen3.6:latest,profile,public image
+6756,Mandarin Chinese,qwen3.6:latest,minimalist,minimalist
