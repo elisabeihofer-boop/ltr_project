@@ -1,0 +1,451 @@
+item_id,L1,model,prompt,target_word,retrieved
+6094,German,qwen3.6:latest,prompt_1,recent,recent
+6098,German,qwen3.6:latest,prompt_1,milk,milk
+6102,German,qwen3.6:latest,prompt_1,log,log
+6110,German,qwen3.6:latest,prompt_1,tragic,tragic
+6116,German,qwen3.6:latest,prompt_1,export,export
+6121,German,qwen3.6:latest,prompt_1,commerce,commerce
+6122,German,qwen3.6:latest,prompt_1,abuse,abuse
+6123,German,qwen3.6:latest,prompt_1,into,into
+6131,German,qwen3.6:latest,prompt_1,panic,panic
+6133,German,qwen3.6:latest,prompt_1,mistaken,wrong
+6136,German,qwen3.6:latest,prompt_1,literal,literal
+6141,German,qwen3.6:latest,prompt_1,specify,state
+6143,German,qwen3.6:latest,prompt_1,article,article
+6146,German,qwen3.6:latest,prompt_1,tsunami,tsunami
+6147,German,qwen3.6:latest,prompt_1,phone,phone
+6148,German,qwen3.6:latest,prompt_1,genuine,genuine
+6152,German,qwen3.6:latest,prompt_1,evening,evening
+6153,German,qwen3.6:latest,prompt_1,finally,finally
+6155,German,qwen3.6:latest,prompt_1,disorder,disorder
+6157,German,qwen3.6:latest,prompt_1,fantasy,fantasy
+6161,German,qwen3.6:latest,prompt_1,mighty,much
+6162,German,qwen3.6:latest,prompt_1,evoke,evoke
+6164,German,qwen3.6:latest,prompt_1,cite,cite
+6168,German,qwen3.6:latest,prompt_1,limitless,limitless
+6169,German,qwen3.6:latest,prompt_1,radical,radical
+6170,German,qwen3.6:latest,prompt_1,dominated,dominant
+6173,German,qwen3.6:latest,prompt_1,reasoning,reasoning
+6174,German,qwen3.6:latest,prompt_1,organism,organism
+6178,German,qwen3.6:latest,prompt_1,cabin,cabin
+6182,German,qwen3.6:latest,prompt_1,shock,shock
+6193,German,qwen3.6:latest,prompt_1,thrive,thrive
+6200,German,qwen3.6:latest,prompt_1,general,general
+6201,German,qwen3.6:latest,prompt_1,cafe,cafe
+6202,German,qwen3.6:latest,prompt_1,precise,precise
+6210,German,qwen3.6:latest,prompt_1,reconstructed,restored
+6212,German,qwen3.6:latest,prompt_1,relaxation,relaxation
+6223,German,qwen3.6:latest,prompt_1,despair,despair
+6224,German,qwen3.6:latest,prompt_1,laugh,laugh
+6225,German,qwen3.6:latest,prompt_1,definitive,definitive
+6227,German,qwen3.6:latest,prompt_1,valuable,valuable
+6228,German,qwen3.6:latest,prompt_1,latin,latin
+6237,German,qwen3.6:latest,prompt_1,refer,refers
+6240,German,qwen3.6:latest,prompt_1,faithfully,faithful
+6247,German,qwen3.6:latest,prompt_1,desperately,desperate
+6250,German,qwen3.6:latest,prompt_1,headlight,headlight
+6255,German,qwen3.6:latest,prompt_1,venture,venture
+6256,German,qwen3.6:latest,prompt_1,minority,minority
+6257,German,qwen3.6:latest,prompt_1,sweat,sweat
+6266,German,qwen3.6:latest,prompt_1,register,register
+6273,German,qwen3.6:latest,prompt_1,sailing,sailing
+6291,German,qwen3.6:latest,prompt_1,frightened,frightened
+6296,German,qwen3.6:latest,prompt_1,offender,offender
+6300,German,qwen3.6:latest,prompt_1,murder,murder
+6301,German,qwen3.6:latest,prompt_1,masterpiece,masterpiece
+6302,German,qwen3.6:latest,prompt_1,ideal,ideal
+6303,German,qwen3.6:latest,prompt_1,bookcase,bookcase
+6304,German,qwen3.6:latest,prompt_1,nurse,nurse
+6305,German,qwen3.6:latest,prompt_1,dominate,dominate
+6307,German,qwen3.6:latest,prompt_1,orchestra,orchestra
+6310,German,qwen3.6:latest,prompt_1,typewriter,typewriter
+6312,German,qwen3.6:latest,prompt_1,hole,hole
+6327,German,qwen3.6:latest,prompt_1,forget,forget
+6336,German,qwen3.6:latest,prompt_1,begin,begin
+6341,German,qwen3.6:latest,prompt_1,distance,distance
+6342,German,qwen3.6:latest,prompt_1,psychologically,psychological
+6348,German,qwen3.6:latest,prompt_1,recycled,recycled
+6351,German,qwen3.6:latest,prompt_1,voicemail,voicemail
+6352,German,qwen3.6:latest,prompt_1,decorated,decorated
+6356,German,qwen3.6:latest,prompt_1,purpose,purpose
+6367,German,qwen3.6:latest,prompt_1,talent,talent
+6369,German,qwen3.6:latest,prompt_1,reality,reality
+6370,German,qwen3.6:latest,prompt_1,transform,transform
+6376,German,qwen3.6:latest,prompt_1,understand,understand
+6378,German,qwen3.6:latest,prompt_1,raise,raise
+6381,German,qwen3.6:latest,prompt_1,commitment,consequence
+6384,German,qwen3.6:latest,prompt_1,attract,attract
+6386,German,qwen3.6:latest,prompt_1,trend,trend
+6392,German,qwen3.6:latest,prompt_1,unfair,unfair
+6394,German,qwen3.6:latest,prompt_1,jealousy,jealousy
+6402,German,qwen3.6:latest,prompt_1,remaining,remaining
+6403,German,qwen3.6:latest,prompt_1,disappointment,disappointment
+6413,German,qwen3.6:latest,prompt_1,cultural,cultural
+6423,German,qwen3.6:latest,prompt_1,logo,logo
+6424,German,qwen3.6:latest,prompt_1,cope,come along
+6427,German,qwen3.6:latest,prompt_1,smoke,smoke
+6428,German,qwen3.6:latest,prompt_1,chain,chain
+6432,German,qwen3.6:latest,prompt_1,up,up
+6436,German,qwen3.6:latest,prompt_1,guard,guard
+6442,German,qwen3.6:latest,prompt_1,toxic,toxic
+6447,German,qwen3.6:latest,prompt_1,end,end
+6452,German,qwen3.6:latest,prompt_1,creature,creature
+6453,German,qwen3.6:latest,prompt_1,hello,hello
+6459,German,qwen3.6:latest,prompt_1,master,master
+6461,German,qwen3.6:latest,prompt_1,murder,murder
+6472,German,qwen3.6:latest,prompt_1,face,face
+6474,German,qwen3.6:latest,prompt_1,location,location
+6487,German,qwen3.6:latest,prompt_1,unreasonable,unreasonable
+6488,German,qwen3.6:latest,prompt_1,infinite,infinite
+6490,German,qwen3.6:latest,prompt_1,physicist,physicist
+6491,German,qwen3.6:latest,prompt_1,book,book
+6504,German,qwen3.6:latest,prompt_1,chair,chair
+6516,German,qwen3.6:latest,prompt_1,loneliness,loneliness
+6522,German,qwen3.6:latest,prompt_1,definite,destined
+6528,German,qwen3.6:latest,prompt_1,sitting,session
+6536,German,qwen3.6:latest,prompt_1,singing,singing
+6538,German,qwen3.6:latest,prompt_1,climbing,climbing
+6543,German,qwen3.6:latest,prompt_1,usually,usually
+6545,German,qwen3.6:latest,prompt_1,considerable,considerable
+6549,German,qwen3.6:latest,prompt_1,fly,fly
+6554,German,qwen3.6:latest,prompt_1,backward,backwards
+6569,German,qwen3.6:latest,prompt_1,windy,windy
+6577,German,qwen3.6:latest,prompt_1,breakout,breakout
+6580,German,qwen3.6:latest,prompt_1,respectful,respectful
+6585,German,qwen3.6:latest,prompt_1,intervene,intervene
+6586,German,qwen3.6:latest,prompt_1,shrug,shrug
+6587,German,qwen3.6:latest,prompt_1,sip,sip
+6610,German,qwen3.6:latest,prompt_1,skiing,skiing
+6611,German,qwen3.6:latest,prompt_1,jasmine,jasmine
+6613,German,qwen3.6:latest,prompt_1,like,like
+6617,German,qwen3.6:latest,prompt_1,between,between
+6619,German,qwen3.6:latest,prompt_1,tropics,tropics
+6622,German,qwen3.6:latest,prompt_1,composite,composed
+6631,German,qwen3.6:latest,prompt_1,posted,prompted
+6637,German,qwen3.6:latest,prompt_1,download,download
+6649,German,qwen3.6:latest,prompt_1,trip,trip
+6650,German,qwen3.6:latest,prompt_1,simultaneously,simultaneously
+6669,German,qwen3.6:latest,prompt_1,adoption,adoption
+6677,German,qwen3.6:latest,prompt_1,debris,dust
+6687,German,qwen3.6:latest,prompt_1,issue,pronounce
+6688,German,qwen3.6:latest,prompt_1,disagree,disagree
+6690,German,qwen3.6:latest,prompt_1,prohibit,prohibited
+6698,German,qwen3.6:latest,prompt_1,address,address
+6699,German,qwen3.6:latest,prompt_1,surroundings,surroundings
+6709,German,qwen3.6:latest,prompt_1,one,one
+6713,German,qwen3.6:latest,prompt_1,unplanned,unplanned
+6722,German,qwen3.6:latest,prompt_1,intersection,intersection
+6723,German,qwen3.6:latest,prompt_1,disgusted,disgusted
+6726,German,qwen3.6:latest,prompt_1,carefree,carefree
+6727,German,qwen3.6:latest,prompt_1,learned,learned
+6732,German,qwen3.6:latest,prompt_1,completely,completely
+6736,German,qwen3.6:latest,prompt_1,induce,inspire
+6738,German,qwen3.6:latest,prompt_1,profile,profile
+6739,German,qwen3.6:latest,prompt_1,sphere,sphere
+6740,German,qwen3.6:latest,prompt_1,close,close
+6744,German,qwen3.6:latest,prompt_1,liquid,liquid
+6750,German,qwen3.6:latest,prompt_1,silk,silk
+6752,German,qwen3.6:latest,prompt_1,first,first
+6756,German,qwen3.6:latest,prompt_1,minimalist,minimalist
+6764,German,qwen3.6:latest,prompt_1,apart,apart
+6765,German,qwen3.6:latest,prompt_1,picture,pictures
+6094,Spanish,qwen3.6:latest,prompt_1,recent,recent
+6098,Spanish,qwen3.6:latest,prompt_1,milk,milk
+6102,Spanish,qwen3.6:latest,prompt_1,log,log
+6110,Spanish,qwen3.6:latest,prompt_1,tragic,tragic
+6116,Spanish,qwen3.6:latest,prompt_1,export,exportation
+6121,Spanish,qwen3.6:latest,prompt_1,commerce,commerce
+6122,Spanish,qwen3.6:latest,prompt_1,abuse,abuse
+6123,Spanish,qwen3.6:latest,prompt_1,into,inside
+6131,Spanish,qwen3.6:latest,prompt_1,panic,panic
+6133,Spanish,qwen3.6:latest,prompt_1,mistaken,mistaken
+6136,Spanish,qwen3.6:latest,prompt_1,literal,literal
+6141,Spanish,qwen3.6:latest,prompt_1,specify,specify
+6143,Spanish,qwen3.6:latest,prompt_1,article,article
+6146,Spanish,qwen3.6:latest,prompt_1,tsunami,tsunami
+6147,Spanish,qwen3.6:latest,prompt_1,phone,phone
+6148,Spanish,qwen3.6:latest,prompt_1,genuine,genuine
+6152,Spanish,qwen3.6:latest,prompt_1,evening,evening
+6153,Spanish,qwen3.6:latest,prompt_1,finally,finally
+6155,Spanish,qwen3.6:latest,prompt_1,disorder,disorder
+6157,Spanish,qwen3.6:latest,prompt_1,fantasy,fantasy
+6161,Spanish,qwen3.6:latest,prompt_1,mighty,marvelous
+6162,Spanish,qwen3.6:latest,prompt_1,evoke,evoke
+6164,Spanish,qwen3.6:latest,prompt_1,cite,cite
+6168,Spanish,qwen3.6:latest,prompt_1,limitless,limitless
+6169,Spanish,qwen3.6:latest,prompt_1,radical,radical
+6170,Spanish,qwen3.6:latest,prompt_1,dominated,directed
+6173,Spanish,qwen3.6:latest,prompt_1,reasoning,reason
+6174,Spanish,qwen3.6:latest,prompt_1,organism,organization
+6178,Spanish,qwen3.6:latest,prompt_1,cabin,cabin
+6182,Spanish,qwen3.6:latest,prompt_1,shock,social
+6193,Spanish,qwen3.6:latest,prompt_1,thrive,thrive
+6200,Spanish,qwen3.6:latest,prompt_1,general,global
+6201,Spanish,qwen3.6:latest,prompt_1,cafe,cafe
+6202,Spanish,qwen3.6:latest,prompt_1,precise,precise
+6210,Spanish,qwen3.6:latest,prompt_1,reconstructed,restored
+6212,Spanish,qwen3.6:latest,prompt_1,relaxation,relaxation
+6223,Spanish,qwen3.6:latest,prompt_1,despair,desperation
+6224,Spanish,qwen3.6:latest,prompt_1,laugh,laugh
+6225,Spanish,qwen3.6:latest,prompt_1,definitive,determined
+6227,Spanish,qwen3.6:latest,prompt_1,valuable,valuable
+6228,Spanish,qwen3.6:latest,prompt_1,latin,Latin
+6237,Spanish,qwen3.6:latest,prompt_1,refer,refer
+6240,Spanish,qwen3.6:latest,prompt_1,faithfully,faithfully
+6247,Spanish,qwen3.6:latest,prompt_1,desperately,desperately
+6250,Spanish,qwen3.6:latest,prompt_1,headlight,headlight
+6255,Spanish,qwen3.6:latest,prompt_1,venture,venture
+6256,Spanish,qwen3.6:latest,prompt_1,minority,minority
+6257,Spanish,qwen3.6:latest,prompt_1,sweat,sweat
+6266,Spanish,qwen3.6:latest,prompt_1,register,register
+6273,Spanish,qwen3.6:latest,prompt_1,sailing,sailing
+6291,Spanish,qwen3.6:latest,prompt_1,frightened,frightened
+6296,Spanish,qwen3.6:latest,prompt_1,offender,offender
+6300,Spanish,qwen3.6:latest,prompt_1,murder,murder
+6301,Spanish,qwen3.6:latest,prompt_1,masterpiece,masterpiece
+6302,Spanish,qwen3.6:latest,prompt_1,ideal,ideal
+6303,Spanish,qwen3.6:latest,prompt_1,bookcase,bookstore
+6304,Spanish,qwen3.6:latest,prompt_1,nurse,nurse
+6305,Spanish,qwen3.6:latest,prompt_1,dominate,dominate
+6307,Spanish,qwen3.6:latest,prompt_1,orchestra,orchestra
+6310,Spanish,qwen3.6:latest,prompt_1,typewriter,typewriter
+6312,Spanish,qwen3.6:latest,prompt_1,hole,hole
+6327,Spanish,qwen3.6:latest,prompt_1,forget,forget
+6336,Spanish,qwen3.6:latest,prompt_1,begin,begin
+6341,Spanish,qwen3.6:latest,prompt_1,distance,distance
+6342,Spanish,qwen3.6:latest,prompt_1,psychologically,psychologically
+6348,Spanish,qwen3.6:latest,prompt_1,recycled,reused
+6351,Spanish,qwen3.6:latest,prompt_1,voicemail,voicemail
+6352,Spanish,qwen3.6:latest,prompt_1,decorated,decorated
+6356,Spanish,qwen3.6:latest,prompt_1,purpose,purpose
+6367,Spanish,qwen3.6:latest,prompt_1,talent,talent
+6369,Spanish,qwen3.6:latest,prompt_1,reality,reality
+6370,Spanish,qwen3.6:latest,prompt_1,transform,transform
+6376,Spanish,qwen3.6:latest,prompt_1,understand,understand
+6378,Spanish,qwen3.6:latest,prompt_1,raise,raise
+6381,Spanish,qwen3.6:latest,prompt_1,commitment,commitment
+6384,Spanish,qwen3.6:latest,prompt_1,attract,attract
+6386,Spanish,qwen3.6:latest,prompt_1,trend,trend
+6392,Spanish,qwen3.6:latest,prompt_1,unfair,unfair
+6394,Spanish,qwen3.6:latest,prompt_1,jealousy,jealousy
+6402,Spanish,qwen3.6:latest,prompt_1,remaining,remaining
+6403,Spanish,qwen3.6:latest,prompt_1,disappointment,disappointment
+6413,Spanish,qwen3.6:latest,prompt_1,cultural,cultural
+6423,Spanish,qwen3.6:latest,prompt_1,logo,logo
+6424,Spanish,qwen3.6:latest,prompt_1,cope,confront
+6427,Spanish,qwen3.6:latest,prompt_1,smoke,smoke
+6428,Spanish,qwen3.6:latest,prompt_1,chain,chain
+6432,Spanish,qwen3.6:latest,prompt_1,up,up
+6436,Spanish,qwen3.6:latest,prompt_1,guard,guard
+6442,Spanish,qwen3.6:latest,prompt_1,toxic,toxic
+6447,Spanish,qwen3.6:latest,prompt_1,end,end
+6452,Spanish,qwen3.6:latest,prompt_1,creature,creature
+6453,Spanish,qwen3.6:latest,prompt_1,hello,hello
+6459,Spanish,qwen3.6:latest,prompt_1,master,master
+6461,Spanish,qwen3.6:latest,prompt_1,murder,murder
+6472,Spanish,qwen3.6:latest,prompt_1,face,face
+6474,Spanish,qwen3.6:latest,prompt_1,location,location
+6487,Spanish,qwen3.6:latest,prompt_1,unreasonable,unreasonable
+6488,Spanish,qwen3.6:latest,prompt_1,infinite,infinite
+6490,Spanish,qwen3.6:latest,prompt_1,physicist,physicist
+6491,Spanish,qwen3.6:latest,prompt_1,book,book
+6504,Spanish,qwen3.6:latest,prompt_1,chair,chair
+6516,Spanish,qwen3.6:latest,prompt_1,loneliness,loneliness
+6522,Spanish,qwen3.6:latest,prompt_1,definite,doubtful
+6528,Spanish,qwen3.6:latest,prompt_1,sitting,shift
+6536,Spanish,qwen3.6:latest,prompt_1,singing,singing
+6538,Spanish,qwen3.6:latest,prompt_1,climbing,climbing
+6543,Spanish,qwen3.6:latest,prompt_1,usually,usually
+6545,Spanish,qwen3.6:latest,prompt_1,considerable,considerable
+6549,Spanish,qwen3.6:latest,prompt_1,fly,fly
+6554,Spanish,qwen3.6:latest,prompt_1,backward,backward
+6569,Spanish,qwen3.6:latest,prompt_1,windy,windy
+6577,Spanish,qwen3.6:latest,prompt_1,breakout,breakout
+6580,Spanish,qwen3.6:latest,prompt_1,respectful,respectful
+6585,Spanish,qwen3.6:latest,prompt_1,intervene,intervene
+6586,Spanish,qwen3.6:latest,prompt_1,shrug,shrug
+6587,Spanish,qwen3.6:latest,prompt_1,sip,sip
+6610,Spanish,qwen3.6:latest,prompt_1,skiing,ski
+6611,Spanish,qwen3.6:latest,prompt_1,jasmine,jasmine
+6613,Spanish,qwen3.6:latest,prompt_1,like,like
+6617,Spanish,qwen3.6:latest,prompt_1,between,between
+6619,Spanish,qwen3.6:latest,prompt_1,tropics,tropical
+6622,Spanish,qwen3.6:latest,prompt_1,composite,composed
+6631,Spanish,qwen3.6:latest,prompt_1,posted,posted
+6637,Spanish,qwen3.6:latest,prompt_1,download,download
+6649,Spanish,qwen3.6:latest,prompt_1,trip,trip
+6650,Spanish,qwen3.6:latest,prompt_1,simultaneously,simultaneously
+6669,Spanish,qwen3.6:latest,prompt_1,adoption,adoption
+6677,Spanish,qwen3.6:latest,prompt_1,debris,debris
+6687,Spanish,qwen3.6:latest,prompt_1,issue,issue
+6688,Spanish,qwen3.6:latest,prompt_1,disagree,disagree
+6690,Spanish,qwen3.6:latest,prompt_1,prohibit,prevent
+6698,Spanish,qwen3.6:latest,prompt_1,address,address
+6699,Spanish,qwen3.6:latest,prompt_1,surroundings,surroundings
+6709,Spanish,qwen3.6:latest,prompt_1,one,one
+6713,Spanish,qwen3.6:latest,prompt_1,unplanned,unplanned
+6722,Spanish,qwen3.6:latest,prompt_1,intersection,intersection
+6723,Spanish,qwen3.6:latest,prompt_1,disgusted,disgusted
+6726,Spanish,qwen3.6:latest,prompt_1,carefree,carefree
+6727,Spanish,qwen3.6:latest,prompt_1,learned,learned
+6732,Spanish,qwen3.6:latest,prompt_1,completely,completely
+6736,Spanish,qwen3.6:latest,prompt_1,induce,induce
+6738,Spanish,qwen3.6:latest,prompt_1,profile,profile
+6739,Spanish,qwen3.6:latest,prompt_1,sphere,sphere
+6740,Spanish,qwen3.6:latest,prompt_1,close,close
+6744,Spanish,qwen3.6:latest,prompt_1,liquid,liquid
+6750,Spanish,qwen3.6:latest,prompt_1,silk,silk
+6752,Spanish,qwen3.6:latest,prompt_1,first,first
+6756,Spanish,qwen3.6:latest,prompt_1,minimalist,minimalist
+6764,Spanish,qwen3.6:latest,prompt_1,apart,apart
+6765,Spanish,qwen3.6:latest,prompt_1,picture,painting
+6094,Mandarin Chinese,qwen3.6:latest,prompt_1,recent,recent
+6098,Mandarin Chinese,qwen3.6:latest,prompt_1,milk,milk
+6102,Mandarin Chinese,qwen3.6:latest,prompt_1,log,log
+6110,Mandarin Chinese,qwen3.6:latest,prompt_1,tragic,tragic
+6116,Mandarin Chinese,qwen3.6:latest,prompt_1,export,export
+6121,Mandarin Chinese,qwen3.6:latest,prompt_1,commerce,commercial
+6122,Mandarin Chinese,qwen3.6:latest,prompt_1,abuse,abuse
+6123,Mandarin Chinese,qwen3.6:latest,prompt_1,into,into
+6131,Mandarin Chinese,qwen3.6:latest,prompt_1,panic,panic
+6133,Mandarin Chinese,qwen3.6:latest,prompt_1,mistaken,mistaken
+6136,Mandarin Chinese,qwen3.6:latest,prompt_1,literal,literal
+6141,Mandarin Chinese,qwen3.6:latest,prompt_1,specify,specify
+6143,Mandarin Chinese,qwen3.6:latest,prompt_1,article,article
+6146,Mandarin Chinese,qwen3.6:latest,prompt_1,tsunami,tsunami
+6147,Mandarin Chinese,qwen3.6:latest,prompt_1,phone,phone
+6148,Mandarin Chinese,qwen3.6:latest,prompt_1,genuine,genuine
+6152,Mandarin Chinese,qwen3.6:latest,prompt_1,evening,evening
+6153,Mandarin Chinese,qwen3.6:latest,prompt_1,finally,finally
+6155,Mandarin Chinese,qwen3.6:latest,prompt_1,disorder,disorder
+6157,Mandarin Chinese,qwen3.6:latest,prompt_1,fantasy,fantasy
+6161,Mandarin Chinese,qwen3.6:latest,prompt_1,mighty,much
+6162,Mandarin Chinese,qwen3.6:latest,prompt_1,evoke,evoke
+6164,Mandarin Chinese,qwen3.6:latest,prompt_1,cite,cite
+6168,Mandarin Chinese,qwen3.6:latest,prompt_1,limitless,limitless
+6169,Mandarin Chinese,qwen3.6:latest,prompt_1,radical,radical
+6170,Mandarin Chinese,qwen3.6:latest,prompt_1,dominated,dominated
+6173,Mandarin Chinese,qwen3.6:latest,prompt_1,reasoning,reasoning
+6174,Mandarin Chinese,qwen3.6:latest,prompt_1,organism,organism
+6178,Mandarin Chinese,qwen3.6:latest,prompt_1,cabin,cabin
+6182,Mandarin Chinese,qwen3.6:latest,prompt_1,shock,shocked
+6193,Mandarin Chinese,qwen3.6:latest,prompt_1,thrive,thrive
+6200,Mandarin Chinese,qwen3.6:latest,prompt_1,general,general
+6201,Mandarin Chinese,qwen3.6:latest,prompt_1,cafe,cafe
+6202,Mandarin Chinese,qwen3.6:latest,prompt_1,precise,precise
+6210,Mandarin Chinese,qwen3.6:latest,prompt_1,reconstructed,reconstructed
+6212,Mandarin Chinese,qwen3.6:latest,prompt_1,relaxation,relaxation
+6223,Mandarin Chinese,qwen3.6:latest,prompt_1,despair,despair
+6224,Mandarin Chinese,qwen3.6:latest,prompt_1,laugh,laugh
+6225,Mandarin Chinese,qwen3.6:latest,prompt_1,definitive,definitive
+6227,Mandarin Chinese,qwen3.6:latest,prompt_1,valuable,valuable
+6228,Mandarin Chinese,qwen3.6:latest,prompt_1,latin,Latin
+6237,Mandarin Chinese,qwen3.6:latest,prompt_1,refer,refer
+6240,Mandarin Chinese,qwen3.6:latest,prompt_1,faithfully,faithfully
+6247,Mandarin Chinese,qwen3.6:latest,prompt_1,desperately,desperately
+6250,Mandarin Chinese,qwen3.6:latest,prompt_1,headlight,headlight
+6255,Mandarin Chinese,qwen3.6:latest,prompt_1,venture,venture
+6256,Mandarin Chinese,qwen3.6:latest,prompt_1,minority,minority
+6257,Mandarin Chinese,qwen3.6:latest,prompt_1,sweat,sweat
+6266,Mandarin Chinese,qwen3.6:latest,prompt_1,register,register
+6273,Mandarin Chinese,qwen3.6:latest,prompt_1,sailing,sailing
+6291,Mandarin Chinese,qwen3.6:latest,prompt_1,frightened,frightened
+6296,Mandarin Chinese,qwen3.6:latest,prompt_1,offender,offender
+6300,Mandarin Chinese,qwen3.6:latest,prompt_1,murder,murder
+6301,Mandarin Chinese,qwen3.6:latest,prompt_1,masterpiece,masterpiece
+6302,Mandarin Chinese,qwen3.6:latest,prompt_1,ideal,ideal
+6303,Mandarin Chinese,qwen3.6:latest,prompt_1,bookcase,bookcase
+6304,Mandarin Chinese,qwen3.6:latest,prompt_1,nurse,nurse
+6305,Mandarin Chinese,qwen3.6:latest,prompt_1,dominate,dominate
+6307,Mandarin Chinese,qwen3.6:latest,prompt_1,orchestra,orchestra
+6310,Mandarin Chinese,qwen3.6:latest,prompt_1,typewriter,typewriter
+6312,Mandarin Chinese,qwen3.6:latest,prompt_1,hole,hole
+6327,Mandarin Chinese,qwen3.6:latest,prompt_1,forget,forget
+6336,Mandarin Chinese,qwen3.6:latest,prompt_1,begin,begin
+6341,Mandarin Chinese,qwen3.6:latest,prompt_1,distance,distance
+6342,Mandarin Chinese,qwen3.6:latest,prompt_1,psychologically,psychologically
+6348,Mandarin Chinese,qwen3.6:latest,prompt_1,recycled,recycled
+6351,Mandarin Chinese,qwen3.6:latest,prompt_1,voicemail,voicemail
+6352,Mandarin Chinese,qwen3.6:latest,prompt_1,decorated,decorated
+6356,Mandarin Chinese,qwen3.6:latest,prompt_1,purpose,purpose
+6367,Mandarin Chinese,qwen3.6:latest,prompt_1,talent,talent
+6369,Mandarin Chinese,qwen3.6:latest,prompt_1,reality,reality
+6370,Mandarin Chinese,qwen3.6:latest,prompt_1,transform,transform
+6376,Mandarin Chinese,qwen3.6:latest,prompt_1,understand,understand
+6378,Mandarin Chinese,qwen3.6:latest,prompt_1,raise,raise
+6381,Mandarin Chinese,qwen3.6:latest,prompt_1,commitment,commitment
+6384,Mandarin Chinese,qwen3.6:latest,prompt_1,attract,attracting
+6386,Mandarin Chinese,qwen3.6:latest,prompt_1,trend,trend
+6392,Mandarin Chinese,qwen3.6:latest,prompt_1,unfair,unfair
+6394,Mandarin Chinese,qwen3.6:latest,prompt_1,jealousy,jealousy
+6402,Mandarin Chinese,qwen3.6:latest,prompt_1,remaining,remaining
+6403,Mandarin Chinese,qwen3.6:latest,prompt_1,disappointment,disappointment
+6413,Mandarin Chinese,qwen3.6:latest,prompt_1,cultural,cultural
+6423,Mandarin Chinese,qwen3.6:latest,prompt_1,logo,logo
+6424,Mandarin Chinese,qwen3.6:latest,prompt_1,cope,cope
+6427,Mandarin Chinese,qwen3.6:latest,prompt_1,smoke,smoke
+6428,Mandarin Chinese,qwen3.6:latest,prompt_1,chain,chain
+6432,Mandarin Chinese,qwen3.6:latest,prompt_1,up,up
+6436,Mandarin Chinese,qwen3.6:latest,prompt_1,guard,guard
+6442,Mandarin Chinese,qwen3.6:latest,prompt_1,toxic,toxic
+6447,Mandarin Chinese,qwen3.6:latest,prompt_1,end,end
+6452,Mandarin Chinese,qwen3.6:latest,prompt_1,creature,creature
+6453,Mandarin Chinese,qwen3.6:latest,prompt_1,hello,hello
+6459,Mandarin Chinese,qwen3.6:latest,prompt_1,master,master
+6461,Mandarin Chinese,qwen3.6:latest,prompt_1,murder,murder
+6472,Mandarin Chinese,qwen3.6:latest,prompt_1,face,face
+6474,Mandarin Chinese,qwen3.6:latest,prompt_1,location,location
+6487,Mandarin Chinese,qwen3.6:latest,prompt_1,unreasonable,unreasonable
+6488,Mandarin Chinese,qwen3.6:latest,prompt_1,infinite,infinite
+6490,Mandarin Chinese,qwen3.6:latest,prompt_1,physicist,physicist
+6491,Mandarin Chinese,qwen3.6:latest,prompt_1,book,book
+6504,Mandarin Chinese,qwen3.6:latest,prompt_1,chair,chair
+6516,Mandarin Chinese,qwen3.6:latest,prompt_1,loneliness,loneliness
+6522,Mandarin Chinese,qwen3.6:latest,prompt_1,definite,definite
+6528,Mandarin Chinese,qwen3.6:latest,prompt_1,sitting,seating
+6536,Mandarin Chinese,qwen3.6:latest,prompt_1,singing,sing
+6538,Mandarin Chinese,qwen3.6:latest,prompt_1,climbing,climbing
+6543,Mandarin Chinese,qwen3.6:latest,prompt_1,usually,usually
+6545,Mandarin Chinese,qwen3.6:latest,prompt_1,considerable,considerable
+6549,Mandarin Chinese,qwen3.6:latest,prompt_1,fly,fly
+6554,Mandarin Chinese,qwen3.6:latest,prompt_1,backward,backward
+6569,Mandarin Chinese,qwen3.6:latest,prompt_1,windy,windy
+6577,Mandarin Chinese,qwen3.6:latest,prompt_1,breakout,breakout
+6580,Mandarin Chinese,qwen3.6:latest,prompt_1,respectful,respectful
+6585,Mandarin Chinese,qwen3.6:latest,prompt_1,intervene,intervene
+6586,Mandarin Chinese,qwen3.6:latest,prompt_1,shrug,shrug
+6587,Mandarin Chinese,qwen3.6:latest,prompt_1,sip,sip
+6610,Mandarin Chinese,qwen3.6:latest,prompt_1,skiing,skiing
+6611,Mandarin Chinese,qwen3.6:latest,prompt_1,jasmine,jasmine
+6613,Mandarin Chinese,qwen3.6:latest,prompt_1,like,like
+6617,Mandarin Chinese,qwen3.6:latest,prompt_1,between,between
+6619,Mandarin Chinese,qwen3.6:latest,prompt_1,tropics,tropics
+6622,Mandarin Chinese,qwen3.6:latest,prompt_1,composite,composite
+6631,Mandarin Chinese,qwen3.6:latest,prompt_1,posted,posted
+6637,Mandarin Chinese,qwen3.6:latest,prompt_1,download,download
+6649,Mandarin Chinese,qwen3.6:latest,prompt_1,trip,trip
+6650,Mandarin Chinese,qwen3.6:latest,prompt_1,simultaneously,simultaneously
+6669,Mandarin Chinese,qwen3.6:latest,prompt_1,adoption,adoption
+6677,Mandarin Chinese,qwen3.6:latest,prompt_1,debris,derelict
+6687,Mandarin Chinese,qwen3.6:latest,prompt_1,issue,issue
+6688,Mandarin Chinese,qwen3.6:latest,prompt_1,disagree,disagree
+6690,Mandarin Chinese,qwen3.6:latest,prompt_1,prohibit,prohibited
+6698,Mandarin Chinese,qwen3.6:latest,prompt_1,address,address
+6699,Mandarin Chinese,qwen3.6:latest,prompt_1,surroundings,surroundings
+6709,Mandarin Chinese,qwen3.6:latest,prompt_1,one,one
+6713,Mandarin Chinese,qwen3.6:latest,prompt_1,unplanned,unplanned
+6722,Mandarin Chinese,qwen3.6:latest,prompt_1,intersection,intersection
+6723,Mandarin Chinese,qwen3.6:latest,prompt_1,disgusted,disgusting
+6726,Mandarin Chinese,qwen3.6:latest,prompt_1,carefree,carefree
+6727,Mandarin Chinese,qwen3.6:latest,prompt_1,learned,learned
+6732,Mandarin Chinese,qwen3.6:latest,prompt_1,completely,completely
+6736,Mandarin Chinese,qwen3.6:latest,prompt_1,induce,induce
+6738,Mandarin Chinese,qwen3.6:latest,prompt_1,profile,public image
+6739,Mandarin Chinese,qwen3.6:latest,prompt_1,sphere,sphere
+6740,Mandarin Chinese,qwen3.6:latest,prompt_1,close,close
+6744,Mandarin Chinese,qwen3.6:latest,prompt_1,liquid,liquid
+6750,Mandarin Chinese,qwen3.6:latest,prompt_1,silk,silk
+6752,Mandarin Chinese,qwen3.6:latest,prompt_1,first,first
+6756,Mandarin Chinese,qwen3.6:latest,prompt_1,minimalist,minimalist
+6764,Mandarin Chinese,qwen3.6:latest,prompt_1,apart,apart
+6765,Mandarin Chinese,qwen3.6:latest,prompt_1,picture,picture
